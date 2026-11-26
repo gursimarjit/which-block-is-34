@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Which Block Is 34? – Campus Route Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="banner">Prototype v2 (revised from Round 1 feedback) with PLACEHOLDER campus layout data. Verify <code>campus.json</code> on foot before presenting.</div>
+
+  <header>
+    <h1>Which Block Is 34?</h1>
+    <p>Search any block, room code (e.g. 34-205), hostel, or gate to get landmark-based turns and an entrance guide.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <form id="routeForm">
+        <label for="from">I am at / I entered from</label>
+        <select id="from" required></select>
+
+        <label for="to">I need to reach</label>
+        <input id="to" list="destList" placeholder="Type e.g. Block 34, 34-205, or Gate 1" required autocomplete="off">
+        <datalist id="destList"></datalist>
+        <p id="roomHint" class="room-hint" hidden></p>
+
+        <div class="row">
+          <button type="submit">Show my route</button>
+          <button type="button" id="swapBtn" class="ghost" title="Swap start and destination (including gates)">&#8644; Swap</button>
+        </div>
+
+        <label id="facilityLabel">Need something nearby? (finds the closest one)</label>
+        <div id="facilityChips" class="chips"></div>
+        <p id="locationNotice" class="ok small" hidden></p>
+
+        <details class="browse">
+          <summary>Browse all places</summary>
+          <div id="browse"></div>
+        </details>
+
+        <div id="recentWrap" hidden>
+          <label>Recent</label>
+          <div id="recent" class="chips"></div>
+        </div>
+      </form>
+      <p id="error" class="error" hidden></p>
+    </section>
+
+    <section id="result" class="card" hidden>
+      <div class="result-head">
+        <div>
+          <h2 id="title"></h2>
+          <p id="summary" class="muted"></p>
+        </div>
+        <button id="printBtn" class="ghost" type="button">Print card</button>
+      </div>
+      <div id="roomBanner" class="room-banner" hidden></div>
+      <div class="result-actions">
+        <button type="button" id="hereBtn" class="here-btn"></button>
+      </div>
+      <ol id="steps"></ol>
+      <svg id="map" viewBox="0 0 600 600" role="img" aria-label="Route map"></svg>
+      <div id="alts" class="alts" hidden></div>
+      <div class="legend small muted">
+        <span class="pin-badge pin-a">A</span>Start
+        <span class="pin-badge pin-b">B</span>Destination
+        <span class="dot gate"></span>Gate
+        <span class="dot landmark"></span>Landmark
+        <span class="dot block"></span>Block
+        <span class="dot hit"></span>Route stop
+      </div>
+      <p class="muted small">Distances and times are approximate (walking speed about 75 m/min).</p>
+    </section>
+
+    <details class="card" id="testPanel">
+      <summary>Observer panel: user-testing session (for your team, not the visitor)</summary>
+      <p class="muted small">Hand the screen over and stay silent. Use a code like V1 for each tester, never a real name.</p>
+      <div class="grid">
+        <div>
+          <label for="tester">Tester code</label>
+          <input id="tester" placeholder="V1">
+          <label for="task">Task given</label>
+          <input id="task" placeholder="Reach Block 34 from Gate 2">
+          <div class="row">
+            <button type="button" id="startBtn">Start timer</button>
+            <button type="button" id="stopBtn" class="ghost">Task finished</button>
+            <span id="timer">0 s</span>
+          </div>
+          <label class="check"><input type="checkbox" id="completed"> Reached the destination without help</label>
+        </div>
+        <div>
+          <label for="liked">Liked</label><textarea id="liked" rows="2"></textarea>
+          <label for="criticised">Criticised</label><textarea id="criticised" rows="2"></textarea>
+          <label for="asked">Asked (questions)</label><textarea id="asked" rows="2"></textarea>
+          <label for="ideas">New ideas</label><textarea id="ideas" rows="2"></textarea>
+          <label for="issue">Issue seen</label><input id="issue" placeholder="What went wrong?">
+          <label for="severity">Severity</label>
+          <select id="severity"><option>none</option><option>small</option><option>medium</option><option>serious</option></select>
+        </div>
+      </div>
+      <button type="button" id="saveFb">Save session</button>
+      <a href="/api/feedback.csv" target="_blank" id="downloadFb">Download all sessions (CSV)</a>
+      <p id="saved" class="ok" hidden>Saved.</p>
+    </details>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
