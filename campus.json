@@ -1,0 +1,2200 @@
+{
+ "_note": "PLACEHOLDER DATA. The map shape, distances and landmarks are a plausible layout so every block (1-38), hostel and common facility can be searched. Replace each entry with what you verify on foot (shadowing, guard-question logs). 'aliases' = other names visitors type; 'has' = facility tags used by the Nearest finder (washroom, water, atm, food, medical, xerox, library, help). Do not submit this as research findings.",
+ "nodes": [
+  {
+   "id": "G1",
+   "name": "Main Gate (Gate 1)",
+   "type": "gate",
+   "x": 6,
+   "y": 50,
+   "aliases": [
+    "gate 1",
+    "main gate",
+    "g1",
+    "entrance"
+   ],
+   "has": [
+    "help",
+    "xerox"
+   ],
+   "entrance": "Follow the tree-lined avenue straight past the visitor desk to the Main Gate (Gate 1) exit lane."
+  },
+  {
+   "id": "G2",
+   "name": "Gate 2",
+   "type": "gate",
+   "x": 50,
+   "y": 95,
+   "aliases": [
+    "gate 2",
+    "g2"
+   ],
+   "has": [
+    "help"
+   ],
+   "entrance": "Walk past the security booth straight ahead to the Gate 2 pedestrian barrier and exit."
+  },
+  {
+   "id": "G3",
+   "name": "Gate 3",
+   "type": "gate",
+   "x": 94,
+   "y": 50,
+   "aliases": [
+    "gate 3",
+    "g3"
+   ],
+   "has": [
+    "help"
+   ],
+   "entrance": "Continue past the guard cabin ahead to reach the Gate 3 exit lane."
+  },
+  {
+   "id": "G4",
+   "name": "Gate 4",
+   "type": "gate",
+   "x": 92,
+   "y": 8,
+   "aliases": [
+    "gate 4",
+    "g4",
+    "back gate"
+   ],
+   "has": [
+    "help"
+   ],
+   "entrance": "Stay on the paved lane past the back-gate guard post to the Gate 4 exit."
+  },
+  {
+   "id": "L_FOUNTAIN",
+   "name": "Central Fountain",
+   "type": "landmark",
+   "x": 35,
+   "y": 50,
+   "aliases": [
+    "fountain",
+    "centre",
+    "center"
+   ],
+   "has": [
+    "water",
+    "washroom"
+   ],
+   "entrance": "You will see the open Central Fountain plaza directly ahead at the main junction."
+  },
+  {
+   "id": "L_FOOD",
+   "name": "Food Court",
+   "type": "landmark",
+   "x": 55,
+   "y": 70,
+   "aliases": [
+    "food",
+    "canteen",
+    "cafeteria",
+    "mess",
+    "eat"
+   ],
+   "has": [
+    "food",
+    "water",
+    "washroom"
+   ],
+   "entrance": "Look for the covered seating plaza and open-front food court stalls straight ahead."
+  },
+  {
+   "id": "L_BUS",
+   "name": "Shuttle Stop",
+   "type": "landmark",
+   "x": 62,
+   "y": 40,
+   "aliases": [
+    "bus stop",
+    "shuttle",
+    "e-rickshaw",
+    "auto stand"
+   ],
+   "has": [
+    "water"
+   ],
+   "entrance": "The covered Shuttle Stop shelter sits right beside the main internal road."
+  },
+  {
+   "id": "L_LIB",
+   "name": "Library",
+   "type": "landmark",
+   "x": 50,
+   "y": 22,
+   "aliases": [
+    "central library",
+    "books",
+    "reading room"
+   ],
+   "has": [
+    "library",
+    "water",
+    "washroom"
+   ],
+   "entrance": "Enter via the main Library portico steps facing the Central Garden walkway."
+  },
+  {
+   "id": "L_AUD",
+   "name": "Main Auditorium",
+   "type": "landmark",
+   "x": 66,
+   "y": 10,
+   "aliases": [
+    "auditorium",
+    "unipolis",
+    "event hall",
+    "seminar hall"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ],
+   "entrance": "Main Auditorium lobby doors sit at the top of the wide front plaza steps."
+  },
+  {
+   "id": "L_ADMIN",
+   "name": "Admin Block (Registrar / Fee Counter)",
+   "type": "landmark",
+   "x": 41,
+   "y": 36,
+   "aliases": [
+    "administration",
+    "registrar",
+    "fee counter",
+    "accounts",
+    "office",
+    "admission office",
+    "student welfare"
+   ],
+   "has": [
+    "help",
+    "washroom",
+    "water"
+   ],
+   "entrance": "Enter through the ground-floor glass doors facing the paved lawn path; follow the Registrar / Fee Counter boards inside."
+  },
+  {
+   "id": "L_MALL",
+   "name": "Shopping Mall (Uni Mall)",
+   "type": "landmark",
+   "x": 30,
+   "y": 72,
+   "aliases": [
+    "unimall",
+    "mall",
+    "shops",
+    "stationery",
+    "market",
+    "shopping"
+   ],
+   "has": [
+    "food",
+    "atm",
+    "xerox",
+    "washroom",
+    "water"
+   ],
+   "entrance": "Enter through the main Uni Mall atrium doors facing the front plaza."
+  },
+  {
+   "id": "L_BANK",
+   "name": "Bank & ATM Row",
+   "type": "landmark",
+   "x": 21,
+   "y": 59,
+   "aliases": [
+    "atm",
+    "bank",
+    "cash",
+    "post office"
+   ],
+   "has": [
+    "atm"
+   ]
+  },
+  {
+   "id": "L_MED",
+   "name": "Medical Centre",
+   "type": "landmark",
+   "x": 9,
+   "y": 38,
+   "aliases": [
+    "hospital",
+    "doctor",
+    "clinic",
+    "health centre",
+    "ambulance",
+    "dispensary"
+   ],
+   "has": [
+    "medical",
+    "washroom",
+    "water"
+   ],
+   "entrance": "Follow the white boundary lane directly to the Medical Centre reception ramp."
+  },
+  {
+   "id": "L_GUEST",
+   "name": "Guest House",
+   "type": "landmark",
+   "x": 10,
+   "y": 24,
+   "aliases": [
+    "visitor stay",
+    "guest house"
+   ],
+   "has": [
+    "washroom"
+   ]
+  },
+  {
+   "id": "L_PARK",
+   "name": "Parking Area",
+   "type": "landmark",
+   "x": 72,
+   "y": 50,
+   "aliases": [
+    "parking",
+    "bike parking",
+    "car park"
+   ]
+  },
+  {
+   "id": "L_STADIUM",
+   "name": "Stadium / Playground",
+   "type": "landmark",
+   "x": 84,
+   "y": 66,
+   "aliases": [
+    "stadium",
+    "ground",
+    "playground",
+    "cricket ground",
+    "football ground"
+   ],
+   "has": [
+    "water"
+   ]
+  },
+  {
+   "id": "L_SPORTS",
+   "name": "Sports Complex (Gym / Pool / Courts)",
+   "type": "landmark",
+   "x": 88,
+   "y": 82,
+   "aliases": [
+    "sports",
+    "gym",
+    "swimming pool",
+    "pool",
+    "badminton",
+    "basketball",
+    "tennis"
+   ],
+   "has": [
+    "water",
+    "washroom"
+   ]
+  },
+  {
+   "id": "L_XEROX",
+   "name": "Photocopy & Print Shop",
+   "type": "landmark",
+   "x": 45,
+   "y": 56,
+   "aliases": [
+    "xerox",
+    "photocopy",
+    "print",
+    "printout",
+    "stationery shop"
+   ],
+   "has": [
+    "xerox"
+   ]
+  },
+  {
+   "id": "L_TEMPLE",
+   "name": "Temple / Prayer Hall",
+   "type": "landmark",
+   "x": 14,
+   "y": 70,
+   "aliases": [
+    "mandir",
+    "prayer",
+    "gurudwara",
+    "mosque",
+    "worship"
+   ],
+   "has": [
+    "water"
+   ]
+  },
+  {
+   "id": "L_GARDEN",
+   "name": "Central Garden",
+   "type": "landmark",
+   "x": 44,
+   "y": 44,
+   "aliases": [
+    "park",
+    "lawn",
+    "garden",
+    "sitting area"
+   ],
+   "has": [
+    "water"
+   ]
+  },
+  {
+   "id": "L_HELP",
+   "name": "Help Desk / Security Post",
+   "type": "landmark",
+   "x": 20,
+   "y": 46,
+   "aliases": [
+    "security",
+    "guard",
+    "information",
+    "lost and found",
+    "help desk"
+   ],
+   "has": [
+    "help",
+    "water",
+    "washroom"
+   ],
+   "entrance": "The Help Desk / Security Post counter sits right beside the main walkway."
+  },
+  {
+   "id": "BH1",
+   "name": "Boys Hostel 1 (BH-1)",
+   "type": "hostel",
+   "x": 12,
+   "y": 84,
+   "aliases": [
+    "bh1",
+    "bh 1",
+    "boys hostel 1",
+    "hostel 1"
+   ],
+   "has": [
+    "water",
+    "washroom"
+   ]
+  },
+  {
+   "id": "BH2",
+   "name": "Boys Hostel 2 (BH-2)",
+   "type": "hostel",
+   "x": 19,
+   "y": 90,
+   "aliases": [
+    "bh2",
+    "bh 2",
+    "boys hostel 2",
+    "hostel 2"
+   ],
+   "has": [
+    "water",
+    "washroom"
+   ]
+  },
+  {
+   "id": "BH3",
+   "name": "Boys Hostel 3 (BH-3)",
+   "type": "hostel",
+   "x": 27,
+   "y": 86,
+   "aliases": [
+    "bh3",
+    "bh 3",
+    "boys hostel 3",
+    "hostel 3"
+   ],
+   "has": [
+    "water",
+    "washroom"
+   ]
+  },
+  {
+   "id": "BH4",
+   "name": "Boys Hostel 4 (BH-4)",
+   "type": "hostel",
+   "x": 6,
+   "y": 90,
+   "aliases": [
+    "bh4",
+    "bh 4",
+    "boys hostel 4",
+    "hostel 4"
+   ],
+   "has": [
+    "water",
+    "washroom"
+   ]
+  },
+  {
+   "id": "GH1",
+   "name": "Girls Hostel 1 (GH-1)",
+   "type": "hostel",
+   "x": 84,
+   "y": 36,
+   "aliases": [
+    "gh1",
+    "gh 1",
+    "girls hostel 1"
+   ],
+   "has": [
+    "water",
+    "washroom"
+   ]
+  },
+  {
+   "id": "GH2",
+   "name": "Girls Hostel 2 (GH-2)",
+   "type": "hostel",
+   "x": 90,
+   "y": 28,
+   "aliases": [
+    "gh2",
+    "gh 2",
+    "girls hostel 2"
+   ],
+   "has": [
+    "water",
+    "washroom"
+   ]
+  },
+  {
+   "id": "GH3",
+   "name": "Girls Hostel 3 (GH-3)",
+   "type": "hostel",
+   "x": 80,
+   "y": 28,
+   "aliases": [
+    "gh3",
+    "gh 3",
+    "girls hostel 3"
+   ],
+   "has": [
+    "water",
+    "washroom"
+   ]
+  },
+  {
+   "id": "GH4",
+   "name": "Girls Hostel 4 (GH-4)",
+   "type": "hostel",
+   "x": 88,
+   "y": 20,
+   "aliases": [
+    "gh4",
+    "gh 4",
+    "girls hostel 4"
+   ],
+   "has": [
+    "water",
+    "washroom"
+   ]
+  },
+  {
+   "id": "M_BOYS",
+   "name": "Boys Mess",
+   "type": "food",
+   "x": 22,
+   "y": 80,
+   "aliases": [
+    "boys mess",
+    "mess"
+   ],
+   "has": [
+    "food",
+    "water"
+   ]
+  },
+  {
+   "id": "M_GIRLS",
+   "name": "Girls Mess",
+   "type": "food",
+   "x": 82,
+   "y": 24,
+   "aliases": [
+    "girls mess",
+    "mess"
+   ],
+   "has": [
+    "food",
+    "water"
+   ]
+  },
+  {
+   "id": "F_CAFE",
+   "name": "Library Cafe",
+   "type": "food",
+   "x": 46,
+   "y": 28,
+   "aliases": [
+    "cafe",
+    "coffee",
+    "tea stall",
+    "chai"
+   ],
+   "has": [
+    "food",
+    "water"
+   ]
+  },
+  {
+   "id": "F_NIGHT",
+   "name": "Night Canteen",
+   "type": "food",
+   "x": 36,
+   "y": 84,
+   "aliases": [
+    "night canteen",
+    "late night food",
+    "juice corner"
+   ],
+   "has": [
+    "food"
+   ]
+  },
+  {
+   "id": "B1",
+   "name": "Block 1",
+   "type": "block",
+   "x": 8,
+   "y": 16,
+   "aliases": [
+    "block 1",
+    "b1",
+    "b-1",
+    "blk 1",
+    "1"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B2",
+   "name": "Block 2",
+   "type": "block",
+   "x": 14,
+   "y": 10,
+   "aliases": [
+    "block 2",
+    "b2",
+    "b-2",
+    "blk 2",
+    "2"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B3",
+   "name": "Block 3",
+   "type": "block",
+   "x": 20,
+   "y": 6,
+   "aliases": [
+    "block 3",
+    "b3",
+    "b-3",
+    "blk 3",
+    "3"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B4",
+   "name": "Block 4",
+   "type": "block",
+   "x": 27,
+   "y": 10,
+   "aliases": [
+    "block 4",
+    "b4",
+    "b-4",
+    "blk 4",
+    "4"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B5",
+   "name": "Block 5",
+   "type": "block",
+   "x": 33,
+   "y": 6,
+   "aliases": [
+    "block 5",
+    "b5",
+    "b-5",
+    "blk 5",
+    "5"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B6",
+   "name": "Block 6",
+   "type": "block",
+   "x": 38,
+   "y": 12,
+   "aliases": [
+    "block 6",
+    "b6",
+    "b-6",
+    "blk 6",
+    "6"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B7",
+   "name": "Block 7",
+   "type": "block",
+   "x": 32,
+   "y": 16,
+   "aliases": [
+    "block 7",
+    "b7",
+    "b-7",
+    "blk 7",
+    "7"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B8",
+   "name": "Block 8",
+   "type": "block",
+   "x": 15,
+   "y": 18,
+   "aliases": [
+    "block 8",
+    "b8",
+    "b-8",
+    "blk 8",
+    "8"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B9",
+   "name": "Block 9",
+   "type": "block",
+   "x": 19,
+   "y": 30,
+   "aliases": [
+    "block 9",
+    "b9",
+    "b-9",
+    "blk 9",
+    "9"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B10",
+   "name": "Block 10",
+   "type": "block",
+   "x": 13,
+   "y": 30,
+   "aliases": [
+    "block 10",
+    "b10",
+    "b-10",
+    "blk 10",
+    "10"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B11",
+   "name": "Block 11",
+   "type": "block",
+   "x": 6,
+   "y": 30,
+   "aliases": [
+    "block 11",
+    "b11",
+    "b-11",
+    "blk 11",
+    "11"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B12",
+   "name": "Block 12",
+   "type": "block",
+   "x": 30,
+   "y": 32,
+   "aliases": [
+    "block 12",
+    "b12",
+    "b-12",
+    "blk 12",
+    "12"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B13",
+   "name": "Block 13",
+   "type": "block",
+   "x": 25,
+   "y": 25,
+   "aliases": [
+    "block 13",
+    "b13",
+    "b-13",
+    "blk 13",
+    "13"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B14",
+   "name": "Block 14",
+   "type": "block",
+   "x": 22,
+   "y": 40,
+   "aliases": [
+    "block 14",
+    "b14",
+    "b-14",
+    "blk 14",
+    "14"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B15",
+   "name": "Block 15",
+   "type": "block",
+   "x": 30,
+   "y": 42,
+   "aliases": [
+    "block 15",
+    "b15",
+    "b-15",
+    "blk 15",
+    "15"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B16",
+   "name": "Block 16",
+   "type": "block",
+   "x": 17,
+   "y": 52,
+   "aliases": [
+    "block 16",
+    "b16",
+    "b-16",
+    "blk 16",
+    "16"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B17",
+   "name": "Block 17",
+   "type": "block",
+   "x": 26,
+   "y": 53,
+   "aliases": [
+    "block 17",
+    "b17",
+    "b-17",
+    "blk 17",
+    "17"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B18",
+   "name": "Block 18",
+   "type": "block",
+   "x": 36,
+   "y": 62,
+   "aliases": [
+    "block 18",
+    "b18",
+    "b-18",
+    "blk 18",
+    "18"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B19",
+   "name": "Block 19",
+   "type": "block",
+   "x": 42,
+   "y": 66,
+   "aliases": [
+    "block 19",
+    "b19",
+    "b-19",
+    "blk 19",
+    "19"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B20",
+   "name": "Block 20",
+   "type": "block",
+   "x": 37,
+   "y": 74,
+   "aliases": [
+    "block 20",
+    "b20",
+    "b-20",
+    "blk 20",
+    "20"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B21",
+   "name": "Block 21",
+   "type": "block",
+   "x": 46,
+   "y": 76,
+   "aliases": [
+    "block 21",
+    "b21",
+    "b-21",
+    "blk 21",
+    "21"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B22",
+   "name": "Block 22",
+   "type": "block",
+   "x": 48,
+   "y": 84,
+   "aliases": [
+    "block 22",
+    "b22",
+    "b-22",
+    "blk 22",
+    "22"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B23",
+   "name": "Block 23",
+   "type": "block",
+   "x": 60,
+   "y": 84,
+   "aliases": [
+    "block 23",
+    "b23",
+    "b-23",
+    "blk 23",
+    "23"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B24",
+   "name": "Block 24",
+   "type": "block",
+   "x": 62,
+   "y": 76,
+   "aliases": [
+    "block 24",
+    "b24",
+    "b-24",
+    "blk 24",
+    "24"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B25",
+   "name": "Block 25",
+   "type": "block",
+   "x": 66,
+   "y": 64,
+   "aliases": [
+    "block 25",
+    "b25",
+    "b-25",
+    "blk 25",
+    "25"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B26",
+   "name": "Block 26",
+   "type": "block",
+   "x": 76,
+   "y": 70,
+   "aliases": [
+    "block 26",
+    "b26",
+    "b-26",
+    "blk 26",
+    "26"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B27",
+   "name": "Block 27",
+   "type": "block",
+   "x": 78,
+   "y": 58,
+   "aliases": [
+    "block 27",
+    "b27",
+    "b-27",
+    "blk 27",
+    "27"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B28",
+   "name": "Block 28",
+   "type": "block",
+   "x": 70,
+   "y": 58,
+   "aliases": [
+    "block 28",
+    "b28",
+    "b-28",
+    "blk 28",
+    "28"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B29",
+   "name": "Block 29",
+   "type": "block",
+   "x": 80,
+   "y": 48,
+   "aliases": [
+    "block 29",
+    "b29",
+    "b-29",
+    "blk 29",
+    "29"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B30",
+   "name": "Block 30",
+   "type": "block",
+   "x": 86,
+   "y": 56,
+   "aliases": [
+    "block 30",
+    "b30",
+    "b-30",
+    "blk 30",
+    "30"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B31",
+   "name": "Block 31",
+   "type": "block",
+   "x": 66,
+   "y": 48,
+   "aliases": [
+    "block 31",
+    "b31",
+    "b-31",
+    "blk 31",
+    "31"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B32",
+   "name": "Block 32",
+   "type": "block",
+   "x": 72,
+   "y": 62,
+   "aliases": [
+    "block 32",
+    "b32",
+    "b-32",
+    "blk 32",
+    "32"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B33",
+   "name": "Block 33",
+   "type": "block",
+   "x": 58,
+   "y": 52,
+   "aliases": [
+    "block 33",
+    "b33",
+    "b-33",
+    "blk 33",
+    "33"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B34",
+   "name": "Block 34",
+   "type": "block",
+   "x": 78,
+   "y": 25,
+   "aliases": [
+    "block 34",
+    "b34",
+    "b-34",
+    "blk 34",
+    "34"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ],
+   "entrance": "Look for the bold '34' signboard above the main glass lobby doors on the front courtyard side facing the sports ground boundary."
+  },
+  {
+   "id": "B35",
+   "name": "Block 35",
+   "type": "block",
+   "x": 86,
+   "y": 14,
+   "aliases": [
+    "block 35",
+    "b35",
+    "b-35",
+    "blk 35",
+    "35"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B36",
+   "name": "Block 36",
+   "type": "block",
+   "x": 70,
+   "y": 22,
+   "aliases": [
+    "block 36",
+    "b36",
+    "b-36",
+    "blk 36",
+    "36"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B37",
+   "name": "Block 37",
+   "type": "block",
+   "x": 58,
+   "y": 16,
+   "aliases": [
+    "block 37",
+    "b37",
+    "b-37",
+    "blk 37",
+    "37"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  },
+  {
+   "id": "B38",
+   "name": "Block 38",
+   "type": "block",
+   "x": 40,
+   "y": 82,
+   "aliases": [
+    "block 38",
+    "b38",
+    "b-38",
+    "blk 38",
+    "38"
+   ],
+   "has": [
+    "washroom",
+    "water"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "a": "G1",
+   "b": "L_FOUNTAIN",
+   "m": 400,
+   "landmark": "the wide road with trees on both sides",
+   "text_ab": "Enter and walk straight along the tree-lined road until you reach the Central Fountain.",
+   "text_ba": "Walk back along the tree-lined road toward the gate."
+  },
+  {
+   "a": "G1",
+   "b": "L_HELP",
+   "m": 180,
+   "landmark": "the guard room just inside the gate"
+  },
+  {
+   "a": "G1",
+   "b": "L_MED",
+   "m": 380,
+   "landmark": "the road with the white boundary wall"
+  },
+  {
+   "a": "L_HELP",
+   "b": "L_FOUNTAIN",
+   "m": 220,
+   "landmark": "the straight internal road"
+  },
+  {
+   "a": "L_HELP",
+   "b": "L_BANK",
+   "m": 160,
+   "landmark": "the small shops lane"
+  },
+  {
+   "a": "L_BANK",
+   "b": "L_FOUNTAIN",
+   "m": 230,
+   "landmark": "the side road with the bank signboards"
+  },
+  {
+   "a": "L_BANK",
+   "b": "L_MALL",
+   "m": 180,
+   "landmark": "the shaded footpath"
+  },
+  {
+   "a": "L_BANK",
+   "b": "L_MED",
+   "m": 300,
+   "landmark": "the road with the white boundary wall"
+  },
+  {
+   "a": "L_MED",
+   "b": "L_GUEST",
+   "m": 260,
+   "landmark": "the road with the flowering shrubs"
+  },
+  {
+   "a": "L_FOUNTAIN",
+   "b": "L_GARDEN",
+   "m": 130,
+   "landmark": "the garden steps"
+  },
+  {
+   "a": "L_GARDEN",
+   "b": "L_ADMIN",
+   "m": 110,
+   "landmark": "the paved path beside the lawn"
+  },
+  {
+   "a": "L_ADMIN",
+   "b": "L_LIB",
+   "m": 240,
+   "landmark": "the garden"
+  },
+  {
+   "a": "L_FOUNTAIN",
+   "b": "L_LIB",
+   "m": 300,
+   "landmark": "the garden"
+  },
+  {
+   "a": "L_FOUNTAIN",
+   "b": "L_BUS",
+   "m": 350,
+   "landmark": "the main internal road"
+  },
+  {
+   "a": "L_FOUNTAIN",
+   "b": "L_FOOD",
+   "m": 330,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "L_FOUNTAIN",
+   "b": "L_XEROX",
+   "m": 160,
+   "landmark": "the cycle stand lane"
+  },
+  {
+   "a": "L_XEROX",
+   "b": "L_FOOD",
+   "m": 210,
+   "landmark": "the row of small shops"
+  },
+  {
+   "a": "L_FOUNTAIN",
+   "b": "L_MALL",
+   "m": 300,
+   "landmark": "the road with the street lamps"
+  },
+  {
+   "a": "L_MALL",
+   "b": "L_FOOD",
+   "m": 330,
+   "landmark": "the market lane"
+  },
+  {
+   "a": "L_MALL",
+   "b": "L_TEMPLE",
+   "m": 200,
+   "landmark": "the quiet side path"
+  },
+  {
+   "a": "L_BUS",
+   "b": "G3",
+   "m": 450,
+   "landmark": "the road with the speed breakers"
+  },
+  {
+   "a": "L_BUS",
+   "b": "L_PARK",
+   "m": 140,
+   "landmark": "the parking lot"
+  },
+  {
+   "a": "L_PARK",
+   "b": "G3",
+   "m": 320,
+   "landmark": "the road with the speed breakers"
+  },
+  {
+   "a": "L_PARK",
+   "b": "L_STADIUM",
+   "m": 250,
+   "landmark": "the boundary of the playground"
+  },
+  {
+   "a": "L_STADIUM",
+   "b": "L_SPORTS",
+   "m": 170,
+   "landmark": "the running track"
+  },
+  {
+   "a": "L_STADIUM",
+   "b": "G3",
+   "m": 290,
+   "landmark": "the ground fence"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "L_SPORTS",
+   "m": 420,
+   "landmark": "the long straight road past the ground"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "G2",
+   "m": 280,
+   "landmark": "the small shops"
+  },
+  {
+   "a": "L_LIB",
+   "b": "F_CAFE",
+   "m": 70,
+   "landmark": "the steps beside the reading lawn"
+  },
+  {
+   "a": "L_LIB",
+   "b": "L_AUD",
+   "m": 260,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "L_AUD",
+   "b": "G4",
+   "m": 310,
+   "landmark": "the road with the flowering shrubs"
+  },
+  {
+   "a": "L_BUS",
+   "b": "L_AUD",
+   "m": 380,
+   "landmark": "the road with the banners"
+  },
+  {
+   "a": "L_BUS",
+   "b": "L_ADMIN",
+   "m": 270,
+   "landmark": "the road beside the Admin Block"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "F_NIGHT",
+   "m": 220,
+   "landmark": "the juice corner"
+  },
+  {
+   "a": "F_NIGHT",
+   "b": "M_BOYS",
+   "m": 190,
+   "landmark": "the hostel road"
+  },
+  {
+   "a": "G2",
+   "b": "F_NIGHT",
+   "m": 290,
+   "landmark": "the boundary wall"
+  },
+  {
+   "a": "BH1",
+   "b": "M_BOYS",
+   "m": 140,
+   "landmark": "the hostel mess road"
+  },
+  {
+   "a": "BH2",
+   "b": "M_BOYS",
+   "m": 140,
+   "landmark": "the hostel mess road"
+  },
+  {
+   "a": "BH3",
+   "b": "M_BOYS",
+   "m": 100,
+   "landmark": "the hostel mess road"
+  },
+  {
+   "a": "BH4",
+   "b": "M_BOYS",
+   "m": 250,
+   "landmark": "the hostel mess road"
+  },
+  {
+   "a": "M_BOYS",
+   "b": "L_MALL",
+   "m": 150,
+   "landmark": "the road with the stationery shops"
+  },
+  {
+   "a": "BH4",
+   "b": "BH1",
+   "m": 110,
+   "landmark": "the hostel lane"
+  },
+  {
+   "a": "BH2",
+   "b": "BH3",
+   "m": 120,
+   "landmark": "the hostel lane"
+  },
+  {
+   "a": "GH1",
+   "b": "M_GIRLS",
+   "m": 160,
+   "landmark": "the hostel mess road"
+  },
+  {
+   "a": "GH2",
+   "b": "M_GIRLS",
+   "m": 120,
+   "landmark": "the hostel mess road"
+  },
+  {
+   "a": "GH3",
+   "b": "M_GIRLS",
+   "m": 60,
+   "landmark": "the hostel mess road"
+  },
+  {
+   "a": "GH4",
+   "b": "M_GIRLS",
+   "m": 90,
+   "landmark": "the hostel mess road"
+  },
+  {
+   "a": "M_GIRLS",
+   "b": "L_PARK",
+   "m": 420,
+   "landmark": "the road with the security booth"
+  },
+  {
+   "a": "M_GIRLS",
+   "b": "G4",
+   "m": 520,
+   "landmark": "the north boundary road"
+  },
+  {
+   "a": "GH1",
+   "b": "GH2",
+   "m": 130,
+   "landmark": "the hostel lane"
+  },
+  {
+   "a": "GH3",
+   "b": "GH4",
+   "m": 150,
+   "landmark": "the hostel lane"
+  },
+  {
+   "a": "L_FOUNTAIN",
+   "b": "B13",
+   "m": 250,
+   "landmark": "the red-brick wall",
+   "text_ab": "Take the path on your left beside the red-brick wall."
+  },
+  {
+   "a": "L_LIB",
+   "b": "B34",
+   "m": 380,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "L_BUS",
+   "b": "B34",
+   "m": 300,
+   "landmark": "the sports ground boundary"
+  },
+  {
+   "a": "L_BUS",
+   "b": "B32",
+   "m": 260,
+   "landmark": "the parking lot"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "B32",
+   "m": 220,
+   "landmark": "the cycle stand"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "B38",
+   "m": 200,
+   "landmark": "the bakery"
+  },
+  {
+   "a": "G2",
+   "b": "B38",
+   "m": 300,
+   "landmark": "the boundary wall"
+  },
+  {
+   "a": "L_GUEST",
+   "b": "B1",
+   "m": 110,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "L_MED",
+   "b": "B1",
+   "m": 290,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "B1",
+   "b": "B8",
+   "m": 90,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_GUEST",
+   "b": "B2",
+   "m": 190,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "L_MED",
+   "b": "B2",
+   "m": 370,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "B2",
+   "b": "B3",
+   "m": 90,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_GUEST",
+   "b": "B3",
+   "m": 270,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "L_MED",
+   "b": "B3",
+   "m": 440,
+   "landmark": "the red-brick wall"
+  },
+  {
+   "a": "L_GUEST",
+   "b": "B4",
+   "m": 290,
+   "landmark": "the road with the notice boards"
+  },
+  {
+   "a": "L_LIB",
+   "b": "B4",
+   "m": 340,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "B4",
+   "b": "B5",
+   "m": 90,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_LIB",
+   "b": "B5",
+   "m": 300,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "L_GUEST",
+   "b": "B5",
+   "m": 380,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "L_LIB",
+   "b": "B6",
+   "m": 200,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "L_ADMIN",
+   "b": "B6",
+   "m": 310,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "B6",
+   "b": "B7",
+   "m": 90,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_LIB",
+   "b": "B7",
+   "m": 250,
+   "landmark": "the red-brick wall"
+  },
+  {
+   "a": "L_ADMIN",
+   "b": "B7",
+   "m": 290,
+   "landmark": "the road with the notice boards"
+  },
+  {
+   "a": "L_GUEST",
+   "b": "B8",
+   "m": 100,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "L_MED",
+   "b": "B8",
+   "m": 270,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "L_GUEST",
+   "b": "B9",
+   "m": 140,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "L_MED",
+   "b": "B9",
+   "m": 170,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "B9",
+   "b": "B10",
+   "m": 80,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_GUEST",
+   "b": "B10",
+   "m": 90,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "L_MED",
+   "b": "B10",
+   "m": 120,
+   "landmark": "the red-brick wall"
+  },
+  {
+   "a": "L_GUEST",
+   "b": "B11",
+   "m": 90,
+   "landmark": "the road with the notice boards"
+  },
+  {
+   "a": "L_MED",
+   "b": "B11",
+   "m": 110,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "B11",
+   "b": "B10",
+   "m": 90,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_ADMIN",
+   "b": "B12",
+   "m": 150,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "L_HELP",
+   "b": "B12",
+   "m": 220,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "B12",
+   "b": "B13",
+   "m": 110,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_GUEST",
+   "b": "B13",
+   "m": 200,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "L_ADMIN",
+   "b": "B13",
+   "m": 250,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "B13",
+   "b": "B9",
+   "m": 100,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_HELP",
+   "b": "B14",
+   "m": 80,
+   "landmark": "the red-brick wall"
+  },
+  {
+   "a": "L_MED",
+   "b": "B14",
+   "m": 170,
+   "landmark": "the road with the notice boards"
+  },
+  {
+   "a": "B14",
+   "b": "B15",
+   "m": 110,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_FOUNTAIN",
+   "b": "B15",
+   "m": 120,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "L_HELP",
+   "b": "B15",
+   "m": 140,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "L_HELP",
+   "b": "B16",
+   "m": 90,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "L_BANK",
+   "b": "B16",
+   "m": 100,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "B16",
+   "b": "B17",
+   "m": 120,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_BANK",
+   "b": "B17",
+   "m": 100,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "L_HELP",
+   "b": "B17",
+   "m": 120,
+   "landmark": "the red-brick wall"
+  },
+  {
+   "a": "L_XEROX",
+   "b": "B18",
+   "m": 140,
+   "landmark": "the road with the notice boards"
+  },
+  {
+   "a": "L_MALL",
+   "b": "B18",
+   "m": 150,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "B18",
+   "b": "B19",
+   "m": 90,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_XEROX",
+   "b": "B19",
+   "m": 140,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "L_MALL",
+   "b": "B19",
+   "m": 170,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "L_MALL",
+   "b": "B20",
+   "m": 90,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "B20",
+   "m": 240,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "B20",
+   "b": "B38",
+   "m": 110,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "B21",
+   "m": 140,
+   "landmark": "the red-brick wall"
+  },
+  {
+   "a": "L_MALL",
+   "b": "B21",
+   "m": 210,
+   "landmark": "the road with the notice boards"
+  },
+  {
+   "a": "B21",
+   "b": "B22",
+   "m": 110,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "G2",
+   "b": "B22",
+   "m": 150,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "B22",
+   "m": 200,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "B23",
+   "m": 190,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "G2",
+   "b": "B23",
+   "m": 190,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "B23",
+   "b": "B24",
+   "m": 110,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "B24",
+   "m": 120,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "G2",
+   "b": "B24",
+   "m": 290,
+   "landmark": "the red-brick wall"
+  },
+  {
+   "a": "L_FOOD",
+   "b": "B25",
+   "m": 160,
+   "landmark": "the road with the notice boards"
+  },
+  {
+   "a": "L_PARK",
+   "b": "B25",
+   "m": 200,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "B25",
+   "b": "B32",
+   "m": 80,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_STADIUM",
+   "b": "B26",
+   "m": 120,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "L_SPORTS",
+   "b": "B26",
+   "m": 220,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "B26",
+   "b": "B32",
+   "m": 120,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_PARK",
+   "b": "B27",
+   "m": 130,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "L_STADIUM",
+   "b": "B27",
+   "m": 130,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "B27",
+   "b": "B32",
+   "m": 90,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_PARK",
+   "b": "B28",
+   "m": 110,
+   "landmark": "the red-brick wall"
+  },
+  {
+   "a": "L_STADIUM",
+   "b": "B28",
+   "m": 210,
+   "landmark": "the road with the notice boards"
+  },
+  {
+   "a": "B28",
+   "b": "B32",
+   "m": 60,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_PARK",
+   "b": "B29",
+   "m": 110,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "G3",
+   "b": "B29",
+   "m": 180,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "B29",
+   "b": "B30",
+   "m": 130,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "G3",
+   "b": "B30",
+   "m": 130,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "L_STADIUM",
+   "b": "B30",
+   "m": 130,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "B30",
+   "b": "B27",
+   "m": 110,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_PARK",
+   "b": "B31",
+   "m": 80,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "L_BUS",
+   "b": "B31",
+   "m": 120,
+   "landmark": "the red-brick wall"
+  },
+  {
+   "a": "B31",
+   "b": "B33",
+   "m": 120,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_PARK",
+   "b": "B32",
+   "m": 160,
+   "landmark": "the road with the notice boards"
+  },
+  {
+   "a": "L_STADIUM",
+   "b": "B32",
+   "m": 160,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "L_BUS",
+   "b": "B33",
+   "m": 160,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "L_XEROX",
+   "b": "B33",
+   "m": 180,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "L_AUD",
+   "b": "B34",
+   "m": 250,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "B34",
+   "b": "B36",
+   "m": 110,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "G4",
+   "b": "B35",
+   "m": 110,
+   "landmark": "the shaded path"
+  },
+  {
+   "a": "L_AUD",
+   "b": "B35",
+   "m": 270,
+   "landmark": "the red-brick wall"
+  },
+  {
+   "a": "B35",
+   "b": "B34",
+   "m": 180,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_AUD",
+   "b": "B36",
+   "m": 160,
+   "landmark": "the road with the notice boards"
+  },
+  {
+   "a": "L_BUS",
+   "b": "B36",
+   "m": 260,
+   "landmark": "the covered walkway"
+  },
+  {
+   "a": "L_LIB",
+   "b": "B37",
+   "m": 130,
+   "landmark": "the garden path"
+  },
+  {
+   "a": "L_AUD",
+   "b": "B37",
+   "m": 130,
+   "landmark": "the lamp-post road"
+  },
+  {
+   "a": "B37",
+   "b": "B36",
+   "m": 170,
+   "landmark": "the walkway between the two blocks"
+  },
+  {
+   "a": "L_MALL",
+   "b": "B38",
+   "m": 180,
+   "landmark": "the cycle track"
+  },
+  {
+   "a": "B38",
+   "b": "B22",
+   "m": 110,
+   "landmark": "the walkway between the two blocks"
+  }
+ ]
+}
